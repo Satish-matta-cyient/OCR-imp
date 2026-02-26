@@ -1,0 +1,207 @@
+[
+  {
+    "page": 1,
+    "columns": [
+      "Col1",
+      "Col2",
+      "extracted_table-7",
+      "Col4",
+      "Col5",
+      "Col6"
+    ],
+    "rows": [
+      {
+        "Col1": "#",
+        "Col2": "Item name",
+        "extracted_table-7": "Item Code",
+        "Col4": "Quantity\nUnit",
+        "Col5": "Price/Unit(\n)₹",
+        "Col6": "Amount(\n)₹"
+      },
+      {
+        "Col1": "",
+        "Col2": "1 Alphonso Mango (Z) (2 pieces)",
+        "extracted_table-7": "10004221",
+        "Col4": "3 Pac",
+        "Col5": "185",
+        "Col6": "555"
+      },
+      {
+        "Col1": "",
+        "Col2": "2 Assorted Capsicum (Z)",
+        "extracted_table-7": "10005469",
+        "Col4": "3 Pac",
+        "Col5": "60",
+        "Col6": "180"
+      },
+      {
+        "Col1": "",
+        "Col2": "3 Avocado (Z) (+150 gm)",
+        "extracted_table-7": "10007246",
+        "Col4": "9 Pac",
+        "Col5": "65",
+        "Col6": "585"
+      },
+      {
+        "Col1": "",
+        "Col2": "4 Baby Corn (Z) (200 gm)",
+        "extracted_table-7": "10004994",
+        "Col4": "2 Pac",
+        "Col5": "30",
+        "Col6": "60"
+      },
+      {
+        "Col1": "",
+        "Col2": "5 Blettli Grapes (Z) 1250g",
+        "extracted_table-7": "10004126",
+        "Col4": "8 Pac",
+        "Col5": "42",
+        "Col6": "336"
+      },
+      {
+        "Col1": "",
+        "Col2": "6 Blueberry (Z) (125gm)",
+        "extracted_table-7": "10110378",
+        "Col4": "4 Pac",
+        "Col5": "210",
+        "Col6": "840"
+      },
+      {
+        "Col1": "",
+        "Col2": "7 Broccoli (Z) (200 gm)",
+        "extracted_table-7": "10014006",
+        "Col4": "5 Pac",
+        "Col5": "32",
+        "Col6": "160"
+      },
+      {
+        "Col1": "",
+        "Col2": "8 Button Mushroom (Z) (180 gm)",
+        "extracted_table-7": "10006013",
+        "Col4": "13 Pac",
+        "Col5": "34",
+        "Col6": "442"
+      },
+      {
+        "Col1": "",
+        "Col2": "9 Cherry tomato (Z) (200gm)",
+        "extracted_table-7": "10002345",
+        "Col4": "2 Pac",
+        "Col5": "35",
+        "Col6": "70"
+      },
+      {
+        "Col1": "",
+        "Col2": "10 Coconut Chunks(Packet) (Z) 1100",
+        "extracted_table-7": "10122451",
+        "Col4": "2 Pac",
+        "Col5": "42",
+        "Col6": "84"
+      },
+      {
+        "Col1": "",
+        "Col2": "11 English Cucumber (z) (1500 gm)",
+        "extracted_table-7": "10002241",
+        "Col4": "8 Pac",
+        "Col5": "24",
+        "Col6": "192"
+      },
+      {
+        "Col1": "",
+        "Col2": "12 Fresh Rosemary (Z) (10gm)",
+        "extracted_table-7": "10169812",
+        "Col4": "1 Pac",
+        "Col5": "20",
+        "Col6": "20"
+      },
+      {
+        "Col1": "",
+        "Col2": "13 Fuji Apple - Imported (Z) (2 pieces)",
+        "extracted_table-7": "10016012",
+        "Col4": "2 Pac",
+        "Col5": "90",
+        "Col6": "180"
+      },
+      {
+        "Col1": "",
+        "Col2": "14 Granny Smith Apple (Z) (2 pcs)",
+        "extracted_table-7": "10145101",
+        "Col4": "2 Pac",
+        "Col5": "78",
+        "Col6": "156"
+      },
+      {
+        "Col1": "",
+        "Col2": "15 Green Grapes (z) (500g)",
+        "extracted_table-7": "10015656",
+        "Col4": "12 Pac",
+        "Col5": "57",
+        "Col6": "684"
+      },
+      {
+        "Col1": "",
+        "Col2": "16 Green Kiwi Zespri (Z) (2 PIRCES)",
+        "extracted_table-7": "10147436",
+        "Col4": "1 Pac",
+        "Col5": "100",
+        "Col6": "100"
+      },
+      {
+        "Col1": "",
+        "Col2": "17 Green Lettuce (Z) (1 Pcs)",
+        "extracted_table-7": "10019361",
+        "Col4": "1 Pac",
+        "Col5": "30",
+        "Col6": "30"
+      },
+      {
+        "Col1": "",
+        "Col2": "18 Green Peas (Peeled) (Z) (200 g)",
+        "extracted_table-7": "10013425",
+        "Col4": "4 Pac",
+        "Col5": "42",
+        "Col6": "168"
+      },
+      {
+        "Col1": "",
+        "Col2": "19 Green zucchini (Z) (1pc)",
+        "extracted_table-7": "10005407",
+        "Col4": "1 Pac",
+        "Col5": "32",
+        "Col6": "32"
+      },
+      {
+        "Col1": "",
+        "Col2": "20 Iceberg Lettuce (Z) (250gm)",
+        "extracted_table-7": "10003802",
+        "Col4": "1 Pac",
+        "Col5": "40",
+        "Col6": "40"
+      },
+      {
+        "Col1": "",
+        "Col2": "21 Italian Basil Leaves (Z) (150gm)",
+        "extracted_table-7": "10075451",
+        "Col4": "3 Pac",
+        "Col5": "16",
+        "Col6": "48"
+      },
+      {
+        "Col1": "",
+        "Col2": "22 Mini Orange (Z) (250 gm)",
+        "extracted_table-7": "10006016",
+        "Col4": "2 Pac",
+        "Col5": "50",
+        "Col6": "100"
+      },
+      {
+        "Col1": "",
+        "Col2": "23 Mulberry (Z) (150 Gm)",
+        "extracted_table-7": "10150283",
+        "Col4": "5 Pac",
+        "Col5": "65",
+        "Col6": "325"
+      }
+    ]
+  }
+]
